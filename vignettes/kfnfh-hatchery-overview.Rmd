@@ -91,6 +91,30 @@ tibble(object = objects,
   tbl()
 ```
 
+# Summary of how these data could be used in the sucker DSM hatchery submodel
+
+**Key input parameters and data source**
+
+| Field | Description | Value| Data Table |
+|---|---|---|---|---|---|
+| `wild_BS_added` | Wild broodstock added per year | 2 | KFNFH_broodstock_spawned |
+| `wild_larvae_added` | Wild larvae added per year | 1000 | KFNFH_historical_collection_release |
+| `N_wild_spwn` | Number of wild spawners used | 2 | KFNFH_LRS_ESS_incubation_hatch |
+| `N_captBrd_spwn` | Number of captive broodstock spawned | 5 | KFNFH_broodstock_spawned |
+| `N_capBrd_keep` | Number of captive broodstock retained | 5 | KFNFH_historical_collection_release |
+| `release_stage` | Production stage at release (index into `prod_stage_names`) | 4 (`age3`) | KFNFH_fish_movements; KFNFH_cohort_age |
+| `stochastic` | Whether production draws are stochastic | `FALSE` | NA | 
+| `stock_released` | Which wild population receives released fish | `"ShoreSpwn"` | ? don't know how to figure this out from actual data so need to follow up |
+| `month_release` | Month of release | 10 (October) | KFNFH_fish_movements | 
+
+**Parameters inherent in model**
+
+These components of the submodel could be further informed by actual data
+
+- survival by stage (egg to fry, age-0, age-1, etc)
+- fecundity
+- mortality events (currently modeled as stochastic)
+
 # How the data fit together
 
 Draft diagram of the data objects. The top row follows the general flow of fish through the hatchery as described in the reports; the other
