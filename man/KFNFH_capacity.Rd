@@ -22,6 +22,8 @@ Facility descriptions in the Klamath Falls National Fish Hatchery Annual Reports
 KFNFH_capacity
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Outdoor pond and indoor tank capacity at the Klamath Falls National Fish Hatchery (KFNFH) by fiscal year. Construction changed capacity
 over time, so the current (constrained) capacity and the planned full build-out capacity are recorded as separate rows
 (\code{capacity_type}) rather than choosing one.

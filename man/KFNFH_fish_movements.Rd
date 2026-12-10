@@ -31,6 +31,8 @@ Production Harvest Data Sheet.xlsx (FY2024 supporting tables) sheets Spring 2022
 KFNFH_fish_movements
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 One row per destination of the fish harvested from a pond cycle at the Klamath Falls National Fish Hatchery (KFNFH).
 The destinations are written as free text in the "Stocked To" column of the Production Harvest Data Sheet workbooks
 (FY2022 to FY2025; the Spring 2022 sheet calls it "Disposition") and in the disposition column of the FY2021 report tables.

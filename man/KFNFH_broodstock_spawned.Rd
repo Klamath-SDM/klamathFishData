@@ -24,6 +24,8 @@ Klamath Falls National Fish Hatchery Annual Report for Fiscal Year 2025
 KFNFH_broodstock_spawned
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Number of broodstock, by capture-year class, species and sex, spawned at the Klamath Falls National Fish Hatchery (KFNFH)
 in spring 2025 (Shortnose sucker, SNS, and Lost River sucker, LRS). One LRS record has a capture year that was not recorded.
 

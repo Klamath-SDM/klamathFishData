@@ -27,6 +27,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2024 and 20
 KFNFH_pen_survival
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Survival and growth outcomes for adfluvial suckers reared in net pens
 (including Upper Klamath Lake and Gerber Reservoir) as part of the
 Sucker Assisted Rearing Program, by operation year. Years in which a pen was

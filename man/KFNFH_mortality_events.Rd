@@ -33,6 +33,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2021-2025 (
 KFNFH_mortality_events
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Disease, water quality, weather, predation and other events described in the narratives of the FY2021-2025
 Klamath Falls National Fish Hatchery (KFNFH) annual reports, with a category, a best-estimate percent lost and a
 severity tier. Most events are not quantified in the reports. Events E01-E28 come from the FY2021-2024 reports;

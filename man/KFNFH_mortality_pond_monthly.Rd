@@ -23,6 +23,8 @@ Klamath Falls National Fish Hatchery mortality spreadsheets: Fiscal Year 23 WQ_M
 KFNFH_mortality_pond_monthly
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Monthly mortality counts by pond from the hatchery's water quality and mortality logs for fiscal years 2023-2025,
 plus per-event mortality during harvest operations in FY2023. The records are at different levels of detail in each
 year (FY2023 is a pond by month table; FY2024 and FY2025 are daily per-pond logs summed to months).

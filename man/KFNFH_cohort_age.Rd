@@ -29,6 +29,8 @@ The rows come from the annual report tables and workbooks behind three objects: 
 KFNFH_cohort_age
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 The age class of each cohort (lot or capture year) at every pond cycle, net pen group and release at the Klamath Falls National Fish Hatchery (KFNFH).
 It stacks \code{KFNFH_pond_growout}, \code{KFNFH_pen_survival} and \code{KFNFH_hatchery_release}, so filtering on one
 \code{cohort} gives its stays and releases in date order. With \code{KFNFH_fish_movements} (which gives the pond a cycle's fish went to next)

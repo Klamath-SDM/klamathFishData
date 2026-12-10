@@ -28,6 +28,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2023, 2024 
 KFNFH_adfluvial_early_rearing
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Early rearing performance of adfluvial (river-origin) sucker larvae
 at the Klamath Falls National Fish Hatchery (KFNFH) during fiscal years 2023, 2024 and 2025.
 Data summarize larval collection, stocking, mortality, and survival

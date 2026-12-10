@@ -23,6 +23,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2021-2025 (
 KFNFH_mortality_events_summary
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Simplified version of \code{KFNFH_mortality_events}: one row per event with the category, whether it was a
 mortality event, the percent mortality and the number of fish lost where available. Most events have no quantity. Computed the same way as \code{KFNFH_mortality_events}; events without a loss in the report (such as E22, E11, E14 and E16) have no percent mortality (see that object).
 }

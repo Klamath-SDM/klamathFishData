@@ -1,12 +1,12 @@
 ---
-title: "KFNFH Hatchery Data Overview"
+title: "KFNFH Hatchery Data Overview (draft)"
 date: "`r Sys.Date()`"
 output:
   rmarkdown::html_vignette:
     css: kfnfh-vignette.css
     fig_caption: yes
 vignette: >
-  %\VignetteIndexEntry{KFNFH Hatchery Data Overview}
+  %\VignetteIndexEntry{KFNFH Hatchery Data Overview (draft)}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -58,13 +58,13 @@ peek <- function(x, cols = 6, rows = 5) {
 ```
 
 <div class="callout">
-<div class="callout-title">Preliminary data</div>
-<p>All data aggregations are preliminary and need to be QC'd by KFNFH.</p>
+<div class="callout-title">Draft and preliminary data</div>
+<p>This vignette is a draft. All data aggregations are preliminary and need to be QC'd by KFNFH.</p>
 </div>
 
 # Purpose
 
-This is a draft, basic tour of the data objects built from the Klamath Falls National Fish Hatchery (KFNFH) annual reports and
+This draft, preliminary vignette is a basic tour of the data objects built from the Klamath Falls National Fish Hatchery (KFNFH) annual reports and
 supporting Excel workbooks. For each object it shows what the object is, which reports and files it came from, what it looks
 like, and one basic exploratory plot. The first section is an overview of the hatchery facilities.
 

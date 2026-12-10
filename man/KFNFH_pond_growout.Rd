@@ -53,6 +53,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2021-2025. 
 KFNFH_pond_growout
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Grow-out performance of adfluvial and East Side Springs (ESS) suckers reared at the Klamath Falls
 National Fish Hatchery (KFNFH) during fiscal years 2021-2025. The dataset
 includes fertilized pond rearing, extended holding, and inventory

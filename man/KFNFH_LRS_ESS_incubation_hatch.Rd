@@ -38,6 +38,8 @@ Klamath Falls National Fish Hatchery Annual Reports for Fiscal Years 2024 and 20
 KFNFH_LRS_ESS_incubation_hatch
 }
 \description{
+\strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+
 Egg incubation and hatch outcomes for wild Lost River suckers spawned from
 East Side Springs (ESS) adults at the Klamath Falls National Fish Hatchery
 during fiscal years 2024 and 2025.

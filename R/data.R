@@ -185,11 +185,13 @@
 #'
 #' @source Bird Research Northwest (2023)
 #' [Avian Predation on UKB Suckers 2021–2023 Summary Report](https://www.birdresearchnw.org/Avian%20Predation%20on%20UKB%20Suckers_Summary%20Report%202021-2023.pdf)
-"predation_estimates_hatchery"
+"avian_predation_estimates"
 
 #' @title Historical Hatchery Collection and Releases, KFNFH
 #' @name KFNFH_historical_collection_release
-#' @description Collections and releases from the Klamath Falls National Fish Hatchery (KFNFH) since its inception in 2016. Data summarizes the annual inputs and outputs of the hatchery program by federal fiscal year (FY2016-2025), plus an approximate count of broodstock on station.
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
+#' Collections and releases from the Klamath Falls National Fish Hatchery (KFNFH) since its inception in 2016. Data summarizes the annual inputs and outputs of the hatchery program by federal fiscal year (FY2016-2025), plus an approximate count of broodstock on station.
 #' Corresponds to **Table 1** and **Table 7** in the FY2025 KFNFH Annual Report. Each annual report reproduces the full history with updated values, so the most recent report is used for all years. Broodstock columns are from the report text.
 #' Note: FY2025 Table 1 gives 30,142 larvae collected in FY2024, while the FY2024 report (Tables 1 and 4), FY2025 Table 7 and the hatchery's larval collection workbook all give 30,150; 30,150 is used here. Annual collection totals (6,036 in FY2023, 30,150 in FY2024, 70,049 in FY2025) were also confirmed against the hatchery workbook \code{2025 Larval Collection and Early Rearing Summary Data (version 1).xlsx}.
 #' @format A tibble with 10 rows and 18 columns
@@ -219,7 +221,9 @@
 
 #' @title Hatchery Distributions and Transfers, KFNFH
 #' @name KFNFH_hatchery_release
-#' @description Summary of all fish distributions for repatriation or transfer from the Klamath Falls National Fish Hatchery during fiscal years 2021-2025. A "distribution" is considered a stocking or repatriation event, while a "transfer" involves moving fish for temporary holding.
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
+#' Summary of all fish distributions for repatriation or transfer from the Klamath Falls National Fish Hatchery during fiscal years 2021-2025. A "distribution" is considered a stocking or repatriation event, while a "transfer" involves moving fish for temporary holding.
 #' FY2025 matches the hatchery workbook \code{FY25 Fish Distribution.xlsx}; the FY2021 and FY2022 totals match \code{FY20-FY25 Pond Summaries and Fish Distributions.xlsx} (FY2023 is 48,377 here and 48,374 in that workbook).
 #' Corresponds to **Table 15** in the FY2025 KFNFH Annual Report, **Table 11** in the FY2024 report, **Table 10** in the FY2023 report, **Table 5** in the FY2022 report, and **Table 2** in the FY2021 report.
 #' @format A tibble with 181 rows and 16 columns
@@ -247,7 +251,8 @@
 
 #' @title Wild LRS Adult Collections – East Side Springs (ESS)
 #' @name KFNFH_LRS_ESS_adult_collection
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Records of wild adult Lost River suckers collected at East Side Springs
 #' for assisted spawning at the Klamath Falls National Fish Hatchery (KFNFH)
 #' during fiscal years 2023-2025. Adults were captured, spawned, and returned
@@ -280,7 +285,8 @@
 
 #' @title LRS ESS Incubation and Hatch Results
 #' @name KFNFH_LRS_ESS_incubation_hatch
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Egg incubation and hatch outcomes for wild Lost River suckers spawned from
 #' East Side Springs (ESS) adults at the Klamath Falls National Fish Hatchery
 #' during fiscal years 2024 and 2025.
@@ -319,7 +325,8 @@
 
 #' @title Adfluvial Early Rearing Performance
 #' @name KFNFH_adfluvial_early_rearing
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Early rearing performance of adfluvial (river-origin) sucker larvae
 #' at the Klamath Falls National Fish Hatchery (KFNFH) during fiscal years 2023, 2024 and 2025.
 #' Data summarize larval collection, stocking, mortality, and survival
@@ -349,7 +356,8 @@
 
 #' @title Adfluvial Pond Grow-out Performance, FY2021-2025
 #' @name KFNFH_pond_growout
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Grow-out performance of adfluvial and East Side Springs (ESS) suckers reared at the Klamath Falls
 #' National Fish Hatchery (KFNFH) during fiscal years 2021-2025. The dataset
 #' includes fertilized pond rearing, extended holding, and inventory
@@ -408,7 +416,8 @@
 
 #' @title Net Pen Survival of Adfluvial Suckers
 #' @name KFNFH_pen_survival
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Survival and growth outcomes for adfluvial suckers reared in net pens
 #' (including Upper Klamath Lake and Gerber Reservoir) as part of the
 #' Sucker Assisted Rearing Program, by operation year. Years in which a pen was
@@ -461,7 +470,8 @@
 
 #' @title Where the Fish of a Pond Cycle Went, KFNFH
 #' @name KFNFH_fish_movements
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' One row per destination of the fish harvested from a pond cycle at the Klamath Falls National Fish Hatchery (KFNFH).
 #' The destinations are written as free text in the "Stocked To" column of the Production Harvest Data Sheet workbooks
 #' (FY2022 to FY2025; the Spring 2022 sheet calls it "Disposition") and in the disposition column of the FY2021 report tables.
@@ -493,7 +503,8 @@
 
 #' @title Age of Each Cohort by Pond, Net Pen and Release, KFNFH
 #' @name KFNFH_cohort_age
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' The age class of each cohort (lot or capture year) at every pond cycle, net pen group and release at the Klamath Falls National Fish Hatchery (KFNFH).
 #' It stacks \code{KFNFH_pond_growout}, \code{KFNFH_pen_survival} and \code{KFNFH_hatchery_release}, so filtering on one
 #' \code{cohort} gives its stays and releases in date order. With \code{KFNFH_fish_movements} (which gives the pond a cycle's fish went to next)
@@ -525,7 +536,8 @@
 
 #' @title Hatchery Mortality Events from Report Narratives, KFNFH
 #' @name KFNFH_mortality_events
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Disease, water quality, weather, predation and other events described in the narratives of the FY2021-2025
 #' Klamath Falls National Fish Hatchery (KFNFH) annual reports, with a category, a best-estimate percent lost and a
 #' severity tier. Most events are not quantified in the reports. Events E01-E28 come from the FY2021-2024 reports;
@@ -571,7 +583,8 @@
 
 #' @title Hatchery Mortality Events Summary, KFNFH
 #' @name KFNFH_mortality_events_summary
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Simplified version of \code{KFNFH_mortality_events}: one row per event with the category, whether it was a
 #' mortality event, the percent mortality and the number of fish lost where available. Most events have no quantity. Computed the same way as \code{KFNFH_mortality_events}; events without a loss in the report (such as E22, E11, E14 and E16) have no percent mortality (see that object).
 #'
@@ -592,7 +605,8 @@
 
 #' @title Monthly Pond Mortality, KFNFH
 #' @name KFNFH_mortality_pond_monthly
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Monthly mortality counts by pond from the hatchery's water quality and mortality logs for fiscal years 2023-2025,
 #' plus per-event mortality during harvest operations in FY2023. The records are at different levels of detail in each
 #' year (FY2023 is a pond by month table; FY2024 and FY2025 are daily per-pond logs summed to months).
@@ -616,7 +630,8 @@
 
 #' @title Hatchery Pond and Tank Capacity, KFNFH
 #' @name KFNFH_capacity
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Outdoor pond and indoor tank capacity at the Klamath Falls National Fish Hatchery (KFNFH) by fiscal year. Construction changed capacity
 #' over time, so the current (constrained) capacity and the planned full build-out capacity are recorded as separate rows
 #' (\code{capacity_type}) rather than choosing one.
@@ -642,7 +657,8 @@
 
 #' @title Broodstock Spawned by Capture Year, KFNFH
 #' @name KFNFH_broodstock_spawned
-#' @description
+#' @description \strong{Draft and preliminary data.} This object is a draft. Its values are preliminary and need to be QC'd by KFNFH.
+#'
 #' Number of broodstock, by capture-year class, species and sex, spawned at the Klamath Falls National Fish Hatchery (KFNFH)
 #' in spring 2025 (Shortnose sucker, SNS, and Lost River sucker, LRS). One LRS record has a capture year that was not recorded.
 #'
